@@ -95,7 +95,7 @@ The app is currently in **beta** and under active development. Features may chan
 - **AMOLED** theme
 - **English** app interface (UI)
 - **Tamil** app interface (UI)
-- **18+ setting OFF by default**
+- **21+ setting OFF by default**
 - **Report bugs** using the in-app **report button** (with **replies**) or the GitHub report shortcut
 - **Request Novel** — if a novel is missing, request it with name, author, chapters, language, website link and image reference
 - **Settings total counts** for the library
