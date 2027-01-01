@@ -27,6 +27,16 @@ The app is currently in **beta** and under active development. Features may chan
 - 📱 **Android app** — lightweight APK download from GitHub Releases
 - 🔄 **Regular beta updates** — new builds are published in Releases
 
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshots/home-mini-player.jpg" width="260" alt="Home and mini player">
+  <img src="screenshots/novel-detail.jpg" width="260" alt="Novel detail">
+  <img src="screenshots/reader.jpg" width="260" alt="Reader">
+</p>
+
+<p align="center"><strong>Home + mini player</strong> &nbsp;·&nbsp; <strong>Novel detail</strong> &nbsp;·&nbsp; <strong>Reader</strong></p>
+
 ## ⬇️ Download
 
 ### Latest release
@@ -71,4 +81,3 @@ Please include:
 - What you were doing when the problem happened
 - Steps to reproduce the issue
 - Screenshot or screen recording, if possible
-- What you expected to happen and what actually happened
