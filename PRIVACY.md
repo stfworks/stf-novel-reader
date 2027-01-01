@@ -19,12 +19,12 @@ STF Novel Reader is a Beta Android novel and comic reader with translation and t
 - Downloads and updates are provided through GitHub Releases and app stores where listed.
 
 ## Your choices
-- 18+ content is OFF by default and only shows if you turn it on in Settings.
+- 21+ content is OFF by default and only shows if you turn it on in Settings.
 - You can delete downloads, cache, library items, and history inside the app. Logging out keeps your local library on the phone.
 - To ask about your data, contact: gsanjeevstf.3@gmail.com
 
 ## Children
-The app is not directed at children. Adult content is hidden unless the 18+ setting is turned on by the user.
+The app is not directed at children. Adult content is hidden unless the 21+ setting is turned on by the user.
 
 ## Changes
 This policy may be updated as the Beta app changes. The latest version is kept with the app listing.
