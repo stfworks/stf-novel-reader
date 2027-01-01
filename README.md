@@ -20,22 +20,96 @@ The app is currently in **beta** and under active development. Features may chan
 
 ## ✨ Features
 
-- 📚 **Novel reader** — read novels in a clean, focused reading experience
-- 🖼️ **Comic reader** — read comics page by page
-- 🔊 **Text-to-speech (TTS)** — listen instead of reading
-- 🇮🇳 **Tamil support** — built with Tamil readers in mind
-- 📱 **Android app** — lightweight APK download from GitHub Releases
-- 🔄 **Regular beta updates** — new builds are published in Releases
+### 📚 Novels & Comics
+
+- **10,000+ novels** and **50,000+ comics**
+- **One card per title** — no duplicate cards for the same title
+- **Highest chapter count** shown for each title
+- Browse by **genre**, **search** for titles, and see **alternate titles**
+- **Related / linked titles** shown in **reading order**
+- **Language change** option
+
+### 📖 Reading
+
+- **Tamil full-chapter translation** — read the full chapter in Tamil
+- **Original / Tamil toggle** — switch between the original text and Tamil
+- **Exact continue** — continue exactly where you left off
+- **Line highlight** while reading / listening
+- **Copy**, **Play from here**, and **Hide unwanted lines** options
+- Comic **zoom** and **auto-scroll**
+
+### 🔊 Listening
+
+- **Tamil text-to-speech (TTS)** with **male and female voices**
+- Adjustable **speed** and **pitch**
+- **Pronunciation replacement**
+- **Background play**
+- **Mini player**
+- **Sleep timer**
+- **Volume boost**
+
+### 🌐 Sources
+
+- **Automatic source fallback** when a source fails
+- Manual **Source Change**
+- Source labels: **Raw**, **Uncut**, **MTL**, and **Translated**
+
+### ⬇️ Offline Downloads
+
+- **Select chapters** to download
+- Download **Tamil text + audio** once
+- **Read and play offline** after downloading
+- See **storage size** and **delete** downloads
+
+### 📚 Library & Sync
+
+- **Library**, **history**, **favorites**, **reading**, **dropped**, and **downloads** lists
+- **Login** and **cloud sync**
+- **Import / export**
+
+### 📱 App
+
+- **Dark**, **Light**, and **AMOLED** themes
+- **English / Tamil** app interface (UI)
+- **18+ setting OFF by default**
+- In-app **report button** with **replies**
+- **What's New** section
+- **Built-in auto-update** from GitHub Releases
+- 🚧 **Beta — under development**
 
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="screenshots/home-mini-player.jpg" width="260" alt="Home and mini player">
-  <img src="screenshots/novel-detail.jpg" width="260" alt="Novel detail">
-  <img src="screenshots/reader.jpg" width="260" alt="Reader">
+  <img src="screenshots/home.jpg" width="240" alt="Home">
+  <img src="screenshots/novels.jpg" width="240" alt="Novels">
+  <img src="screenshots/novels-grid.jpg" width="240" alt="Novels grid">
 </p>
 
-<p align="center"><strong>Home + mini player</strong> &nbsp;·&nbsp; <strong>Novel detail</strong> &nbsp;·&nbsp; <strong>Reader</strong></p>
+<p align="center"><strong>Home</strong> &nbsp;·&nbsp; <strong>Novels</strong> &nbsp;·&nbsp; <strong>Novels grid</strong></p>
+
+<p align="center">
+  <img src="screenshots/novels-more.jpg" width="240" alt="More novels">
+  <img src="screenshots/comics.jpg" width="240" alt="Comics">
+  <img src="screenshots/comics-grid.jpg" width="240" alt="Comics grid">
+</p>
+
+<p align="center"><strong>More novels</strong> &nbsp;·&nbsp; <strong>Comics</strong> &nbsp;·&nbsp; <strong>Comics grid</strong></p>
+
+<p align="center">
+  <img src="screenshots/comics-more.jpg" width="240" alt="More comics">
+  <img src="screenshots/search.jpg" width="240" alt="Search">
+  <img src="screenshots/library.jpg" width="240" alt="Library">
+</p>
+
+<p align="center"><strong>More comics</strong> &nbsp;·&nbsp; <strong>Search</strong> &nbsp;·&nbsp; <strong>Library</strong></p>
+
+<p align="center">
+  <img src="screenshots/settings.jpg" width="240" alt="Settings">
+  <img src="screenshots/novel-detail.jpg" width="240" alt="Novel detail + offline download">
+  <img src="screenshots/tamil-reader.jpg" width="240" alt="Tamil reader">
+</p>
+
+<p align="center"><strong>Settings</strong> &nbsp;·&nbsp; <strong>Novel detail + offline download</strong> &nbsp;·&nbsp; <strong>Tamil reader</strong></p>
 
 ## ⬇️ Download
 
