@@ -32,7 +32,7 @@ The app is currently in **beta** and under active development. Features may chan
 
 ### 📖 Reading
 
-- **Tamil full-chapter translation** — read the full chapter in Tamil
+- **Multi-language translation + text-to-speech (TTS)** — translate and listen in all major languages; choose in **Settings > Reading Language**: Tamil (default), English, Malayalam, Hindi, Telugu, Kannada, Chinese, Japanese, Korean, Arabic, Urdu, Bengali, Marathi, Gujarati, Punjabi. The selected language translation and voice are used, the language is remembered per novel, and offline downloads are in the selected language. **Tamil full-chapter translation** — read the full chapter in Tamil
 - **Original / Tamil toggle** — switch between the original text and Tamil
 - **Exact continue** — continue exactly where you left off
 - **Line-only TTS highlight** — only the current line is highlighted while reading / listening
@@ -143,18 +143,18 @@ The app is currently in **beta** and under active development. Features may chan
 
 👉 **[Download the latest release](https://github.com/stfworks/stf-novel-reader/releases/latest)**
 
-- **Latest version:** v2.8.14
-- **File to install:** `STF-Novel-Reader-v2.8.14-stage3.apk`
+- **Latest version:** v2.9.0
+- **File to install:** `STF-Novel-Reader-v2.9.0-stage3.apk`
 - **Package:** `com.sanjeev.noveltts`
 
-> Download the **APK** file (`STF-Novel-Reader-v2.8.14-stage3.apk`) to install the app.
+> Download the **APK** file (`STF-Novel-Reader-v2.9.0-stage3.apk`) to install the app.
 
 All versions are available on the **[Releases page](https://github.com/stfworks/stf-novel-reader/releases)**.
 
 ## 📲 Installation
 
 1. Open the **[latest release](https://github.com/stfworks/stf-novel-reader/releases/latest)**.
-2. Download `STF-Novel-Reader-v2.8.14-stage3.apk`.
+2. Download `STF-Novel-Reader-v2.9.0-stage3.apk`.
 3. Open the downloaded APK on your Android device.
 4. If Android asks, allow installation from your browser or file manager.
 5. Tap **Install** and open **STF Novel Reader**.
@@ -164,7 +164,7 @@ All versions are available on the **[Releases page](https://github.com/stfworks/
 | Item | Requirement |
 | --- | --- |
 | Platform | Android |
-| Latest version | v2.8.14 |
+| Latest version | v2.9.0 |
 | Package name | `com.sanjeev.noveltts` |
 
 ## 🐛 Report an Issue
@@ -175,7 +175,7 @@ Found a bug or have a suggestion?
 
 Please include:
 
-- App version (for example, v2.8.14)
+- App version (for example, v2.9.0)
 - Device model
 - Android version
 - What you were doing when the problem happened
