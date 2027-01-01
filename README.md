@@ -22,10 +22,11 @@ The app is currently in **beta** and under active development. Features may chan
 
 ### 📚 Novels & Comics
 
-- **10,000+ novels** and **50,000+ comics**
+- **10,000+ novels**
+- **50,000+ comics**
 - **One card per title** — no duplicate cards for the same title
-- **Highest chapter count** shown for each title
-- Browse by **genre**, **search** for titles, and see **alternate titles**
+- **Highest chapter count** shown for each title, so the chapter count matches everywhere (card, detail and list show the highest count); the reader header shows the full chapter total, e.g. Ch 10 / 871
+- Browse by **genre** (genre list without duplicates); **search novels by English name or original-language name**, titles and **alternate titles** — searching "isakai" correctly finds Isekai novels
 - **Related / linked titles** shown in **reading order**
 - **Language change** option
 
@@ -34,17 +35,24 @@ The app is currently in **beta** and under active development. Features may chan
 - **Tamil full-chapter translation** — read the full chapter in Tamil
 - **Original / Tamil toggle** — switch between the original text and Tamil
 - **Exact continue** — continue exactly where you left off
-- **Line highlight** while reading / listening
-- **Copy**, **Play from here**, and **Hide unwanted lines** options
-- Comic **zoom** and **auto-scroll**
+- **Line-only TTS highlight** — only the current line is highlighted while reading / listening
+- **Copy | Play from here | Hide selection** — select/highlight text in the reader to copy it, play TTS from there, or hide it
+- **Hide unwanted lines** — select/highlight a line in the reader and **Hide** it; that line stays hidden in the whole novel. Manage/restore hidden lines in **Hidden Lines**.
+- Comic **zoom**
+- Comic **auto-scroll**
 
 ### 🔊 Listening
 
-- **Tamil text-to-speech (TTS)** with **male and female voices**
-- Adjustable **speed** and **pitch**
-- **Pronunciation replacement**
+- **Tamil text-to-speech (TTS)**
+- **Male voice**
+- **Female voice**
+- Adjustable TTS **speed**
+- Adjustable TTS **pitch**
+- **Pronunciation Replacement** — replace an old word with a new spoken word; TTS speaks the new word everywhere in the novel
 - **Background play**
-- **Mini player**
+- **Mini player** for TTS playback controls
+- **Double-tap text to play** TTS from there
+- **Double-tap outside text for menus**
 - **Sleep timer**
 - **Volume boost**
 
@@ -52,27 +60,45 @@ The app is currently in **beta** and under active development. Features may chan
 
 - **Automatic source fallback** when a source fails
 - Manual **Source Change**
-- Source labels: **Raw**, **Uncut**, **MTL**, and **Translated**
+- **Raw** source label
+- **Uncut** source label
+- **MTL** source label
+- **Translated** source label
 
 ### ⬇️ Offline Downloads
 
 - **Select chapters** to download
-- Download **Tamil text + audio** once
-- **Read and play offline** after downloading
-- See **storage size** and **delete** downloads
+- Download **Tamil text** once
+- Download **Tamil audio** once
+- **Read offline** after downloading
+- **Play offline** after downloading
+- See download **storage size**
+- **Delete** downloads
 
 ### 📚 Library & Sync
 
-- **Library**, **history**, **favorites**, **reading**, **dropped**, and **downloads** lists
-- **Login** and **cloud sync**
-- **Import / export**
+- **Library** list
+- **History** list
+- **Favorites** list
+- **Reading** list
+- **Dropped** list
+- **Downloads** list
+- **Login**
+- **Cloud sync**
+- **Import**
+- **Export**
 
 ### 📱 App
 
-- **Dark**, **Light**, and **AMOLED** themes
-- **English / Tamil** app interface (UI)
+- **Dark** theme
+- **Light** theme
+- **AMOLED** theme
+- **English** app interface (UI)
+- **Tamil** app interface (UI)
 - **18+ setting OFF by default**
-- In-app **report button** with **replies**
+- **Report bugs** using the in-app **report button** (with **replies**) or the GitHub report shortcut
+- **Request Novel** — if a novel is missing, request it with name, author, chapters, language, website link and image reference
+- **Settings total counts** for the library
 - **What's New** section
 - **Built-in auto-update** from GitHub Releases
 - 🚧 **Beta — under development**
